@@ -1,0 +1,13 @@
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const vm = require('node:vm');
+const ts = require('typescript');
+const expected = 'Hi, I’d like to enquire about a session. I understand the minimum booking is two hours, starting at €250.\n\nPreferred date and time: \nNumber of drivers: \nRace series: \nCars needed: \nBringing my own coach: [yes/no]';
+const source = fs.readFileSync('src/data/site.ts', 'utf8');
+const compiled = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.CommonJS } }).outputText;
+const sandbox = { exports: {} };
+vm.runInNewContext(compiled, sandbox);
+const url = new URL(sandbox.exports.contactDetails.whatsapp);
+assert.equal(url.origin + url.pathname, 'https://wa.me/351910673344');
+assert.equal(url.searchParams.get('text'), expected, 'WhatsApp draft must exactly match the approved wording');
+console.log('PASS: shared WhatsApp URL has the correct recipient and exact approved draft');

@@ -1,3 +1,5 @@
+import { contactDetails } from "@/data/site";
+
 export function StructuredData() {
   const localBusiness = {
     "@context": "https://schema.org",
@@ -68,7 +70,7 @@ export function StructuredData() {
       "@type": "ContactPoint",
       contactType: "Customer Service",
       email: "info@algarvesimracing.com",
-      url: "https://wa.me/351910673344",
+      url: contactDetails.whatsapp,
       availableLanguage: ["English", "Portuguese"],
     },
   };
