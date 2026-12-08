@@ -43,7 +43,7 @@ export default function CommunityPage() {
       <section className="mt-12">
         <div className="flex items-center justify-between gap-4">
           <h2 className="font-heading text-3xl font-semibold sm:text-4xl">Pro Drivers</h2>
-          <span className="text-xs uppercase tracking-[0.2em] text-zinc-500">
+          <span className="text-xs uppercase tracking-[0.2em] text-zinc-600">
             Training with us
           </span>
         </div>
@@ -70,7 +70,7 @@ export default function CommunityPage() {
                   <h3 className="font-heading text-xl font-bold text-zinc-900">
                     {driver.name}
                   </h3>
-                  <span className="rounded-full bg-[#FF3131]/10 px-2 py-0.5 text-xs font-medium text-[#FF3131]">
+                  <span className="rounded-full bg-brand/10 px-2 py-0.5 text-xs font-medium text-brand">
                     {driver.title}
                   </span>
                 </div>
@@ -78,8 +78,8 @@ export default function CommunityPage() {
                   &ldquo;{driver.quote}&rdquo;
                 </p>
                 <div className="mt-3 flex items-center gap-2">
-                  <span className="text-xs text-zinc-500">{driver.series}</span>
-                  <span className="text-xs text-[#FF3131]">{driver.hashtag}</span>
+                  <span className="text-xs text-zinc-600">{driver.series}</span>
+                  <span className="text-xs text-brand">{driver.hashtag}</span>
                 </div>
               </div>
             </div>
@@ -90,7 +90,7 @@ export default function CommunityPage() {
       <section className="mt-12">
         <div className="flex items-center justify-between gap-4">
           <h2 className="font-heading text-3xl font-semibold sm:text-4xl">Latest Drivers</h2>
-          <span className="text-xs uppercase tracking-[0.2em] text-zinc-500">
+          <span className="text-xs uppercase tracking-[0.2em] text-zinc-600">
             Stories
           </span>
         </div>
@@ -104,7 +104,7 @@ export default function CommunityPage() {
             href="https://www.instagram.com/algarvesimracing/"
             target="_blank"
             rel="noopener noreferrer"
-            className="text-sm font-semibold text-[#FF3131] transition hover:text-[#cc0000]"
+            className="text-sm font-semibold text-brand transition hover:text-brand-hover"
           >
             Follow @algarvesimracing
           </a>
@@ -125,7 +125,7 @@ export default function CommunityPage() {
               </a>
               <div className="space-y-2 p-4">
                 <p className="line-clamp-3 text-sm text-zinc-700">{post.caption}</p>
-                <p className="text-xs uppercase tracking-wider text-zinc-500">
+                <p className="text-xs uppercase tracking-wider text-zinc-600">
                   {post.date}
                 </p>
               </div>

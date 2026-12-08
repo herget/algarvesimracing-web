@@ -63,14 +63,14 @@ export function SiteNavbar() {
                 key={item.href}
                 href={item.href}
                 className={cn(
-                  "relative pb-2 text-zinc-700 transition hover:text-[#FF3131]",
-                  active && "text-[#FF3131]",
+                  "relative pb-2 text-zinc-700 transition hover:text-brand",
+                  active && "text-brand",
                 )}
               >
                 {item.label}
                 <span
                   className={cn(
-                    "absolute -bottom-0 left-1/2 h-1.5 w-1.5 -translate-x-1/2 rounded-full bg-[#FF3131] transition-opacity",
+                    "absolute -bottom-0 left-1/2 h-1.5 w-1.5 -translate-x-1/2 rounded-full bg-brand transition-opacity",
                     active ? "opacity-100" : "opacity-0",
                   )}
                 />
@@ -111,8 +111,8 @@ export function SiteNavbar() {
                   key={item.href}
                   href={item.href}
                   className={cn(
-                    "rounded-lg px-2 py-1.5 text-sm text-zinc-700 transition hover:text-[#FF3131]",
-                    active && "bg-[#FF3131]/10 text-[#FF3131]",
+                    "rounded-lg px-2 py-1.5 text-sm text-zinc-700 transition hover:text-brand",
+                    active && "bg-brand/10 text-brand",
                   )}
                 >
                   {item.label}

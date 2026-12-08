@@ -43,7 +43,7 @@ export function DriverStories({ stories }: { stories: DriverStory[] }) {
           <div className="relative w-full max-w-md overflow-hidden rounded-2xl bg-zinc-950 text-white shadow-2xl">
             <button
               type="button"
-              className="absolute right-3 top-3 z-10 rounded-full bg-black/50 p-2 text-white"
+              className="absolute right-3 top-3 z-10 rounded-full bg-black/80 p-2 text-white"
               onClick={() => setActiveStory(null)}
               aria-label="Close story"
             >

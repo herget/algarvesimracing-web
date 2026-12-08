@@ -41,7 +41,7 @@ export default function AboutPage() {
         </MagicCard>
 
         <MagicCard className="flex flex-col justify-center gap-6">
-          <blockquote className="font-heading text-3xl font-semibold leading-tight text-[#FF3131]">
+          <blockquote className="font-heading text-3xl font-semibold leading-tight text-brand">
             &quot;For us, sim racing isn&apos;t just a game - it&apos;s an essential tool.&quot;
           </blockquote>
           <p className="text-zinc-700">

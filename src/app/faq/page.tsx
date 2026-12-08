@@ -68,7 +68,7 @@ function FaqItem({ q, a }: { q: string; a: string }) {
         <span className="font-medium text-zinc-900">{q}</span>
         <ChevronDown
           size={18}
-          className={`shrink-0 text-[#FF3131] transition-transform duration-200 ${open ? "rotate-180" : ""}`}
+          className={`shrink-0 text-brand transition-transform duration-200 ${open ? "rotate-180" : ""}`}
         />
       </button>
       {open && (
@@ -82,7 +82,7 @@ export default function FaqPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 sm:px-6">
       <h1 className="font-heading text-4xl font-bold text-zinc-900 sm:text-5xl">FAQ</h1>
-      <p className="mt-4 text-zinc-500">
+      <p className="mt-4 text-zinc-600">
         Everything you need to know before booking your session at Algarve SimRacing.
       </p>
 
@@ -92,21 +92,21 @@ export default function FaqPage() {
         ))}
       </div>
 
-      <div className="mt-12 rounded-2xl bg-[#FF3131] p-8 text-white text-center">
+      <div className="mt-12 rounded-2xl bg-brand p-8 text-white text-center">
         <h2 className="font-heading text-2xl font-bold">Still have questions?</h2>
-        <p className="mt-2 text-white/80">We&apos;re happy to help via WhatsApp or email.</p>
+        <p className="mt-2 text-white">We&apos;re happy to help via WhatsApp or email.</p>
         <div className="mt-5 flex flex-wrap justify-center gap-3">
           <a
             href={contactDetails.whatsapp}
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-lg bg-white px-6 py-2.5 text-sm font-semibold text-[#FF3131] hover:bg-white/90 transition-colors"
+            className="rounded-lg bg-white px-6 py-2.5 text-sm font-semibold text-brand hover:bg-white/90 transition-colors"
           >
             WhatsApp
           </a>
           <a
             href="mailto:info@algarvesimracing.com"
-            className="rounded-lg border border-white/40 px-6 py-2.5 text-sm font-semibold text-white hover:bg-white/10 transition-colors"
+            className="rounded-lg border border-white/40 px-6 py-2.5 text-sm font-semibold text-white hover:bg-black/15 transition-colors"
           >
             Email Us
           </a>
@@ -114,7 +114,7 @@ export default function FaqPage() {
       </div>
 
       <p className="mt-8 text-center">
-        <Link href="/pricing" className="text-sm font-semibold text-[#FF3131] hover:underline">
+        <Link href="/pricing" className="text-sm font-semibold text-brand hover:underline">
           View pricing & packages →
         </Link>
       </p>

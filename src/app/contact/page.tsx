@@ -26,12 +26,12 @@ export default function ContactPage() {
             href={contactDetails.whatsapp}
             target="_blank"
             rel="noopener noreferrer"
-            className="flex items-center gap-3 rounded-xl bg-[#25D366] p-4 text-white transition hover:bg-[#128C7E]"
+            className="flex items-center gap-3 rounded-xl bg-booking-green p-4 text-white transition hover:bg-booking-green-hover"
           >
             <MessageCircle size={24} />
             <div>
               <p className="font-semibold">WhatsApp</p>
-              <p className="text-sm opacity-90">Quick response for bookings</p>
+              <p className="text-sm">Quick response for bookings</p>
             </div>
           </a>
 
@@ -39,7 +39,7 @@ export default function ContactPage() {
             href={contactDetails.emailHref}
             className="flex items-center gap-3 rounded-xl border border-zinc-200 bg-white p-4 transition hover:border-[#FF3131]"
           >
-            <Mail size={24} className="text-[#FF3131]" />
+            <Mail size={24} className="text-brand" />
             <div>
               <p className="font-semibold text-zinc-900">Email</p>
               <p className="text-sm text-zinc-600">{contactDetails.email}</p>
@@ -47,7 +47,7 @@ export default function ContactPage() {
           </a>
 
           <div className="flex items-center gap-3 rounded-xl border border-zinc-200 bg-white p-4">
-            <MapPin size={24} className="text-[#FF3131]" />
+            <MapPin size={24} className="text-brand" />
             <div>
               <p className="font-semibold text-zinc-900">Address</p>
               <p className="text-sm text-zinc-600">{contactDetails.address}</p>
@@ -60,7 +60,7 @@ export default function ContactPage() {
             rel="noopener noreferrer"
             className="flex items-center gap-3 rounded-xl border border-zinc-200 bg-white p-4 transition hover:border-[#FF3131]"
           >
-            <Instagram size={24} className="text-[#FF3131]" />
+            <Instagram size={24} className="text-brand" />
             <div>
               <p className="font-semibold text-zinc-900">Instagram</p>
               <p className="text-sm text-zinc-600">@algarvesimracing</p>
