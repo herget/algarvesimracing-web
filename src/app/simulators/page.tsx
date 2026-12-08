@@ -38,7 +38,7 @@ export default function SimulatorsPage() {
             height={900}
             className="w-full rounded-xl object-cover"
           />
-          <h2 className="font-heading text-3xl font-semibold text-[#FF3131]">
+          <h2 className="font-heading text-3xl font-semibold text-brand">
             Simulator 1: Triple Screen 42&quot; OLED
           </h2>
           <ul className="space-y-2 text-sm text-zinc-700">
@@ -60,7 +60,7 @@ export default function SimulatorsPage() {
             height={900}
             className="w-full rounded-xl object-cover"
           />
-          <h2 className="font-heading text-3xl font-semibold text-[#FF3131]">
+          <h2 className="font-heading text-3xl font-semibold text-brand">
             Simulator 2: Samsung G9 49&quot;
           </h2>
           <ul className="space-y-2 text-sm text-zinc-700">

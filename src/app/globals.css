@@ -1,26 +1,22 @@
 @import "tailwindcss";
 
-/* Dark mode (default) */
-:root,
-.dark {
-  --background: #060607;
-  --foreground: #f5f5f5;
-  --card-bg: rgba(255, 255, 255, 0.04);
-  --border-color: rgba(255, 255, 255, 0.1);
-  --accent: #FF3131;
-  --radial-1: rgba(255, 49, 49, 0.12);
-  --radial-2: rgba(255, 138, 0, 0.08);
-}
-
-/* Light mode */
-.light {
+/* The site uses the same light theme regardless of device preference. */
+:root {
+  color-scheme: light;
   --background: #f4f4f5;
   --foreground: #0a0a0a;
   --card-bg: rgba(0, 0, 0, 0.04);
   --border-color: rgba(0, 0, 0, 0.1);
-  --accent: #cc0000;
   --radial-1: rgba(200, 0, 0, 0.06);
   --radial-2: rgba(180, 80, 0, 0.05);
+}
+
+/* Keep fluorescent brand colors for decorative artwork, not text or controls. */
+@theme {
+  --color-brand: #af1723;
+  --color-brand-hover: #8d101b;
+  --color-booking-green: #126246;
+  --color-booking-green-hover: #0c5139;
 }
 
 @theme inline {

@@ -34,7 +34,7 @@ export function SiteFooter() {
           <ul className="mt-4 space-y-2 text-sm text-zinc-600">
             {navLinks.map((link) => (
               <li key={link.href}>
-                <Link href={link.href} className="transition hover:text-[#FF3131]">
+                <Link href={link.href} className="transition hover:text-brand">
                   {link.label}
                 </Link>
               </li>
@@ -51,14 +51,14 @@ export function SiteFooter() {
                 href={contactDetails.whatsapp}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 transition hover:text-[#FF3131]"
+                className="inline-flex items-center gap-2 transition hover:text-brand"
               >
                 <MessageCircle size={16} />
                 Message us on WhatsApp
               </a>
             </li>
             <li>
-              <a href={contactDetails.emailHref} className="transition hover:text-[#FF3131]">
+              <a href={contactDetails.emailHref} className="transition hover:text-brand">
                 {contactDetails.email}
               </a>
             </li>
@@ -67,7 +67,7 @@ export function SiteFooter() {
                 href={contactDetails.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 transition hover:text-[#FF3131]"
+                className="inline-flex items-center gap-2 transition hover:text-brand"
               >
                 <Instagram size={16} />
                 @algarvesimracing
@@ -77,11 +77,11 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="border-t border-zinc-200/70">
-        <div className="mx-auto flex w-full max-w-6xl flex-col items-start justify-between gap-2 px-4 py-4 text-xs text-zinc-500 sm:flex-row sm:px-6">
+        <div className="mx-auto flex w-full max-w-6xl flex-col items-start justify-between gap-2 px-4 py-4 text-xs text-zinc-600 sm:flex-row sm:px-6">
           <p>© {new Date().getFullYear()} Algarve SimRacing. All rights reserved.</p>
           <div className="flex items-center gap-4">
             {legalLinks.map((item) => (
-              <Link key={item.href} href={item.href} className="transition hover:text-[#FF3131]">
+              <Link key={item.href} href={item.href} className="transition hover:text-brand">
                 {item.label}
               </Link>
             ))}

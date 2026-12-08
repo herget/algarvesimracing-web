@@ -83,7 +83,7 @@ export default function StoryPage() {
       />
 
       <header className="mx-auto max-w-4xl">
-        <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#FF3131]">
+        <p className="text-xs font-semibold uppercase tracking-[0.22em] text-brand">
           From the founders · Track preparation
         </p>
         <h1 className="mt-4 font-heading text-4xl font-bold leading-[1.05] text-zinc-900 sm:text-6xl">
@@ -94,7 +94,7 @@ export default function StoryPage() {
           what to practise, where mistakes begin, and which experiments are better made without a
           repair bill.
         </p>
-        <div className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-zinc-500">
+        <div className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-zinc-600">
           <span>By Gabor Herget, co-founder of Algarve SimRacing</span>
           <span aria-hidden="true">·</span>
           <time dateTime={publishedAt}>12 August 2026</time>
@@ -110,7 +110,7 @@ export default function StoryPage() {
           className="aspect-video w-full object-cover"
           priority
         />
-        <figcaption className="px-5 py-3 text-sm leading-6 text-zinc-500">
+        <figcaption className="px-5 py-3 text-sm leading-6 text-zinc-600">
           Curva Lagos at the Algarve circuit: one of the places where a small mistake can become
           expensive very quickly.
         </figcaption>
@@ -242,27 +242,27 @@ export default function StoryPage() {
         </p>
       </div>
 
-      <aside className="mx-auto mt-14 max-w-4xl rounded-2xl bg-[#FF3131] px-6 py-8 text-white sm:flex sm:items-center sm:justify-between sm:gap-8 sm:px-9">
+      <aside className="mx-auto mt-14 max-w-4xl rounded-2xl bg-brand px-6 py-8 text-white sm:flex sm:items-center sm:justify-between sm:gap-8 sm:px-9">
         <div>
           <h2 className="font-heading text-3xl font-bold">Prepare for your next track day</h2>
-          <p className="mt-2 max-w-2xl leading-7 text-white/85">
+          <p className="mt-2 max-w-2xl leading-7 text-white">
             Tell us the circuit, car and goal. We can build a focused simulator session around
             them at our Portimão studio.
           </p>
         </div>
         <Link
           href="/contact"
-          className="mt-6 inline-flex shrink-0 rounded-lg bg-white px-5 py-3 text-sm font-semibold text-[#cc0000] transition hover:bg-white/90 sm:mt-0"
+          className="mt-6 inline-flex shrink-0 rounded-lg bg-white px-5 py-3 text-sm font-semibold text-brand transition hover:bg-white/90 sm:mt-0"
         >
           Plan a Session
         </Link>
       </aside>
 
-      <p className="mx-auto mt-8 max-w-3xl text-sm leading-6 text-zinc-500">
+      <p className="mx-auto mt-8 max-w-3xl text-sm leading-6 text-zinc-600">
         This article expands on Gabor&apos;s original incident story published on{" "}
         <a
           href="https://open-racer.com/what-simulator-crashes-teach-you"
-          className="font-medium text-[#cc0000] underline decoration-[#cc0000]/30 underline-offset-4 hover:decoration-[#cc0000]"
+          className="font-medium text-brand underline decoration-[#cc0000]/30 underline-offset-4 hover:decoration-[#cc0000]"
         >
           Open Racer
         </a>
