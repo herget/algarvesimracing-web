@@ -73,10 +73,18 @@ export default function ContactPage() {
           <h2 className="font-heading text-2xl font-semibold mb-4">Location</h2>
           <iframe
             title="Algarve SimRacing map"
-            src="https://www.google.com/maps?q=Zona+Industrial+Coca+Maravilhas+Lote+15,+8500-483+Portimao,+Portugal&output=embed"
+            src={contactDetails.googleMapsEmbed}
             className="h-96 w-full rounded-xl border border-zinc-200/70"
             loading="lazy"
           />
+          <a
+            href={contactDetails.googleMaps}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-2 inline-flex min-h-11 items-center text-sm font-semibold text-brand underline underline-offset-4"
+          >
+            Open Algarve SimRacing in Google Maps
+          </a>
         </div>
       </div>
     </div>
