@@ -35,28 +35,22 @@ export default function CommunityPage() {
   return (
     <div className="mx-auto w-full max-w-6xl px-4 py-12 sm:px-6">
       <h1 className="font-heading text-5xl font-bold sm:text-6xl">Community</h1>
-      <p className="mt-4 max-w-3xl text-zinc-700">
-        Live moments from sessions, events, and driver progress at Algarve SimRacing.
-      </p>
+
 
       {/* Pro Drivers Section */}
       <section className="mt-12">
         <div className="flex items-center justify-between gap-4">
           <h2 className="font-heading text-3xl font-semibold sm:text-4xl">Pro Drivers</h2>
-          <span className="text-xs uppercase tracking-[0.2em] text-zinc-600">
-            Training with us
-          </span>
+
         </div>
-        <p className="mt-3 text-zinc-600 max-w-2xl">
-          Professional racers trust Algarve SimRacing for their simulator preparation.
-        </p>
-        <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+
+        <div className="mt-6 grid gap-6 sm:grid-cols-2">
           {proDrivers.map((driver) => (
             <div
               key={driver.name}
-              className="group relative overflow-hidden rounded-2xl border border-zinc-200 bg-white"
+              className="relative"
             >
-              <div className="aspect-[4/3] overflow-hidden">
+              <div className="aspect-[4/3] rounded-2xl overflow-hidden">
                 <Image
                   src={bp(driver.image)}
                   alt={`${driver.name} at Algarve SimRacing`}
@@ -65,8 +59,8 @@ export default function CommunityPage() {
                   className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               </div>
-              <div className="p-5">
-                <div className="flex items-center gap-2">
+              <div className="py-4">
+                <div className="flex flex-wrap items-center gap-2">
                   <h3 className="font-heading text-xl font-bold text-zinc-900">
                     {driver.name}
                   </h3>
@@ -77,7 +71,7 @@ export default function CommunityPage() {
                 <p className="mt-2 text-sm text-zinc-600">
                   &ldquo;{driver.quote}&rdquo;
                 </p>
-                <div className="mt-3 flex items-center gap-2">
+                <div className="mt-3 flex flex-wrap items-center gap-2">
                   <span className="text-xs text-zinc-600">{driver.series}</span>
                   <span className="text-xs text-brand">{driver.hashtag}</span>
                 </div>
@@ -90,9 +84,7 @@ export default function CommunityPage() {
       <section className="mt-12">
         <div className="flex items-center justify-between gap-4">
           <h2 className="font-heading text-3xl font-semibold sm:text-4xl">Latest Drivers</h2>
-          <span className="text-xs uppercase tracking-[0.2em] text-zinc-600">
-            Stories
-          </span>
+
         </div>
         <DriverStories stories={driverStories} />
       </section>
@@ -109,7 +101,7 @@ export default function CommunityPage() {
             Follow @algarvesimracing
           </a>
         </div>
-        <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="mt-6 grid gap-4 sm:grid-cols-2">
           {instagramPosts.map((post) => (
             <article
               key={post.id}

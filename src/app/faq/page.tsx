@@ -62,7 +62,7 @@ function FaqItem({ q, a }: { q: string; a: string }) {
   return (
     <div className="border-b border-zinc-200">
       <button
-        onClick={() => setOpen(!open)}
+        aria-expanded={open} onClick={() => setOpen(!open)}
         className="flex w-full items-center justify-between gap-4 py-5 text-left"
       >
         <span className="font-medium text-zinc-900">{q}</span>
@@ -82,9 +82,7 @@ export default function FaqPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 sm:px-6">
       <h1 className="font-heading text-4xl font-bold text-zinc-900 sm:text-5xl">FAQ</h1>
-      <p className="mt-4 text-zinc-600">
-        Everything you need to know before booking your session at Algarve SimRacing.
-      </p>
+
 
       <div className="mt-10">
         {faqs.map((item) => (
@@ -115,7 +113,7 @@ export default function FaqPage() {
 
       <p className="mt-8 text-center">
         <Link href="/pricing" className="text-sm font-semibold text-brand hover:underline">
-          View pricing & packages →
+          Session pricing →
         </Link>
       </p>
     </div>

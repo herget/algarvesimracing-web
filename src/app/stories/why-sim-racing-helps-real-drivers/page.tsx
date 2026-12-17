@@ -262,7 +262,7 @@ export default function StoryPage() {
         This article expands on Gabor&apos;s original incident story published on{" "}
         <a
           href="https://open-racer.com/what-simulator-crashes-teach-you"
-          className="font-medium text-brand underline decoration-[#cc0000]/30 underline-offset-4 hover:decoration-[#cc0000]"
+          className="font-medium text-brand underline decoration-brand/30 underline-offset-4 hover:decoration-brand"
         >
           Open Racer
         </a>

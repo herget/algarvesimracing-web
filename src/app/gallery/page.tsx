@@ -11,20 +11,20 @@ import { useState } from "react";
 const photos = [
   { src: "/assets/008-900x900-1.jpg",              alt: "Simulator cockpit — immersive driver view",             w: 900, h: 900,  span: "col-span-2 row-span-2" },
   { src: "/assets/11-1536x1152-1.jpg",             alt: "Simulator 1 — triple OLED blue LED room",              w: 900, h: 675,  span: "" },
-  { src: "/assets/15.jpg",                         alt: "Simulator 2 — green hex panels, triple screens",       w: 900, h: 675,  span: "" },
+  { src: "/assets/15.jpg",                         alt: "Simulator in the green room",       w: 900, h: 675,  span: "" },
   { src: "/assets/13-1024x714-1.jpg",              alt: "Cockpit detail — McLaren GT steering wheel",           w: 900, h: 628,  span: "col-span-2" },
   { src: "/assets/12-1024x768-1.jpg",              alt: "Driver in action at the simulator",                    w: 900, h: 675,  span: "" },
   { src: "/assets/Gabor-and-Jussi-1-scaled-900x900-1.jpg", alt: "Founders Gabor and Jussi at the kartodromo", w: 900, h: 900,  span: "" },
   { src: "/assets/002-1-scaled-900x900-1.jpg",     alt: "KZ2 karts at Kartódromo Internacional do Algarve",    w: 900, h: 900,  span: "" },
   { src: "/assets/005-1-scaled-900x900-1.jpg",     alt: "Race car in the garage — real motorsport",            w: 900, h: 900,  span: "" },
-  { src: "/assets/17-768x512-1.jpg",               alt: "Track action at the circuit",                         w: 768, h: 512,  span: "col-span-2" },
+  { src: "/assets/17-768x512-1.jpg",               alt: "Green simulator cockpit",                         w: 768, h: 512,  span: "col-span-2" },
   { src: "/assets/13-768x512-1.jpg",               alt: "Sim cockpit wide angle",                              w: 768, h: 512,  span: "" },
 ];
 
 const trackPhotos = [
   { src: "/assets/002-1-scaled-900x900-1.jpg", alt: "Karts at Kartódromo Internacional do Algarve" },
   { src: "/assets/005-1-scaled-900x900-1.jpg", alt: "Race car in garage — GT track day" },
-  { src: "/assets/17-768x512-1.jpg",           alt: "Racing action on circuit" },
+  { src: "/assets/17-768x512-1.jpg",           alt: "Green simulator cockpit" },
 ];
 
 export default function GalleryPage() {
@@ -64,7 +64,7 @@ export default function GalleryPage() {
           href="https://www.instagram.com/algarvesimracing/"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-2 rounded-lg border border-zinc-200 px-4 py-2 text-sm font-medium text-zinc-700 hover:border-[#FF3131] hover:text-brand transition-colors"
+          className="inline-flex items-center gap-2 rounded-lg border border-zinc-200 px-4 py-2 text-sm font-medium text-zinc-700 hover:border-asr-blue hover:text-brand transition-colors"
         >
           <Instagram size={15} />
           More on Instagram
@@ -72,7 +72,7 @@ export default function GalleryPage() {
       </div>
 
       {/* Masonry-style grid */}
-      <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4 auto-rows-[320px]">
+      <div className="grid grid-cols-2 gap-2 sm:gap-4 sm:grid-cols-3 lg:grid-cols-4 auto-rows-[38vw] sm:auto-rows-[25vw] lg:auto-rows-[min(21vw,275px)]">
         {photos.map((p, i) => (
           <button
             key={i}

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useCallback } from "react";
+import { useEffect, useRef } from "react";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
 import Image from "next/image";
 import { bp } from "@/lib/utils";
@@ -22,39 +22,40 @@ export function ImageModal({
   onNext,
   onPrev,
 }: ImageModalProps) {
-  const handleKeyDown = useCallback(
-    (e: KeyboardEvent) => {
-      if (e.key === "Escape") onClose();
-      if (e.key === "ArrowRight") onNext();
-      if (e.key === "ArrowLeft") onPrev();
-    },
-    [onClose, onNext, onPrev]
-  );
+  const dialog = useRef<HTMLDialogElement>(null);
 
   useEffect(() => {
-    if (isOpen) {
-      document.body.style.overflow = "hidden";
-      window.addEventListener("keydown", handleKeyDown);
-    }
+    const node = dialog.current;
+    if (!isOpen || !node) return;
+    const previous = document.body.style.overflow;
+    node.showModal();
+    document.body.style.overflow = "hidden";
     return () => {
-      document.body.style.overflow = "unset";
-      window.removeEventListener("keydown", handleKeyDown);
+      node.close();
+      document.body.style.overflow = previous;
     };
-  }, [isOpen, handleKeyDown]);
+  }, [isOpen]);
 
   if (!isOpen || !images[currentIndex]) return null;
 
   const currentImage = images[currentIndex];
 
   return (
-    <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/95 backdrop-blur-sm"
+    <dialog
+      ref={dialog}
+      aria-label="Photo viewer"
+      onCancel={onClose}
+      onKeyDown={event => {
+        if (event.key === "ArrowRight") onNext();
+        if (event.key === "ArrowLeft") onPrev();
+      }}
+      className="fixed inset-0 flex h-dvh w-screen max-h-none max-w-none items-center justify-center bg-black/95"
       onClick={onClose}
     >
       {/* Close button */}
       <button
         onClick={onClose}
-        className="absolute top-4 right-4 z-50 rounded-full bg-black/80 p-2 text-white hover:bg-black/95 transition-colors"
+        className="absolute top-4 right-4 z-50 rounded-full bg-black/80 p-2.5 text-white hover:bg-black/95 transition-colors"
         aria-label="Close"
       >
         <X size={24} />
@@ -68,7 +69,7 @@ export function ImageModal({
               e.stopPropagation();
               onPrev();
             }}
-            className="absolute left-4 z-50 rounded-full bg-black/80 p-2 text-white hover:bg-black/95 transition-colors"
+            className="absolute left-4 z-50 rounded-full bg-black/80 p-2.5 text-white hover:bg-black/95 transition-colors"
             aria-label="Previous image"
           >
             <ChevronLeft size={24} />
@@ -78,7 +79,7 @@ export function ImageModal({
               e.stopPropagation();
               onNext();
             }}
-            className="absolute right-4 z-50 rounded-full bg-black/80 p-2 text-white hover:bg-black/95 transition-colors"
+            className="absolute right-4 z-50 rounded-full bg-black/80 p-2.5 text-white hover:bg-black/95 transition-colors"
             aria-label="Next image"
           >
             <ChevronRight size={24} />
@@ -95,7 +96,7 @@ export function ImageModal({
 
       {/* Main image */}
       <div
-        className="relative max-w-[90vw] max-h-[85vh] w-full h-full flex items-center justify-center"
+        className="relative max-w-[90vw] max-h-[calc(100dvh-180px)] w-full h-full flex items-center justify-center"
         onClick={(e) => e.stopPropagation()}
       >
         <Image
@@ -110,10 +111,10 @@ export function ImageModal({
 
       {/* Image caption */}
       {currentImage.alt && (
-        <div className="absolute bottom-16 left-1/2 -translate-x-1/2 text-center">
-          <p className="text-white/80 text-sm">{currentImage.alt}</p>
+        <div className="absolute bottom-16 left-1/2 -translate-x-1/2 text-center w-fit max-w-[90vw] bg-black/80 rounded-lg px-3 py-1">
+          <p className="text-white text-sm">{currentImage.alt}</p>
         </div>
       )}
-    </div>
+    </dialog>
   );
 }

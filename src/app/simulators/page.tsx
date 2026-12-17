@@ -12,13 +12,13 @@ export const metadata: Metadata = {
 
 const gallery = [
   { src: "/assets/11-1536x1152-1.jpg", alt: "Simulator triple OLED setup" },
-  { src: "/assets/12-1024x768-1.jpg", alt: "Simulator pedal and wheel close-up" },
+  { src: "/assets/12-1024x768-1.jpg", alt: "Driver in the triple-screen simulator" },
   { src: "/assets/13-1024x714-1.jpg", alt: "Simulator cockpit angle" },
   { src: "/assets/13-768x512-1.jpg", alt: "Simulator side profile" },
   { src: "/assets/15.jpg", alt: "Venue action shot" },
   { src: "/assets/17-768x512-1.jpg", alt: "Racing session photo" },
-  { src: "/assets/002-1-scaled-900x900-1.jpg", alt: "Simulator interior wide shot" },
-  { src: "/assets/005-1-scaled-900x900-1.jpg", alt: "Secondary simulator action" },
+  { src: "/assets/002-1-scaled-900x900-1.jpg", alt: "Karts outside the garage" },
+  { src: "/assets/005-1-scaled-900x900-1.jpg", alt: "Race car in the garage" },
 ];
 
 export default function SimulatorsPage() {
@@ -26,7 +26,7 @@ export default function SimulatorsPage() {
     <div className="mx-auto w-full max-w-6xl px-4 py-12 sm:px-6">
       <h1 className="font-heading text-5xl font-bold sm:text-6xl">Simulators</h1>
       <p className="mt-4 max-w-3xl text-zinc-700">
-        Two elite rigs engineered for immersion, precision, and real driver development.
+        Both rigs use a Simucube 2 Pro wheelbase and active brake pedal. Choose three OLED screens or a single curved ultrawide.
       </p>
 
       <div className="mt-10 grid gap-6 lg:grid-cols-2">
@@ -36,7 +36,7 @@ export default function SimulatorsPage() {
             alt="Simulator 1 triple OLED setup"
             width={1200}
             height={900}
-            className="w-full rounded-xl object-cover"
+            className="aspect-[4/3] w-full rounded-xl object-cover"
           />
           <h2 className="font-heading text-3xl font-semibold text-brand">
             Simulator 1: Triple Screen 42&quot; OLED
@@ -58,7 +58,7 @@ export default function SimulatorsPage() {
             alt="Simulator 2 ultrawide setup"
             width={1200}
             height={900}
-            className="w-full rounded-xl object-cover"
+            className="aspect-[4/3] w-full rounded-xl object-cover"
           />
           <h2 className="font-heading text-3xl font-semibold text-brand">
             Simulator 2: Samsung G9 49&quot;
@@ -84,7 +84,7 @@ export default function SimulatorsPage() {
               alt={item.alt}
               width={900}
               height={700}
-              className="h-56 w-full rounded-xl object-cover"
+              className="h-56 aspect-[4/3] w-full rounded-xl object-cover"
             />
           ))}
         </div>

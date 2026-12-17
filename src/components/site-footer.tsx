@@ -25,12 +25,12 @@ export function SiteFooter() {
             className="hidden h-auto w-[130px]"
           />
           <p className="mt-4 max-w-xs text-sm text-zinc-600">
-            Portugal&apos;s Premier Sim Racing Experience. Where Virtual Meets Reality.
+            Sim racing and driver coaching in Portimão, Portugal.
           </p>
         </div>
 
         <div>
-          <h3 className="font-heading text-lg font-semibold">Quick Links</h3>
+          <h3 className="font-heading text-lg font-semibold">Explore</h3>
           <ul className="mt-4 space-y-2 text-sm text-zinc-600">
             {navLinks.map((link) => (
               <li key={link.href}>

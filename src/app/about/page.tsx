@@ -54,14 +54,14 @@ export default function AboutPage() {
       <section className="mt-12 grid gap-5 sm:grid-cols-2">
         <Image
           src={bp("/assets/002-1-scaled-900x900-1.jpg")}
-          alt="Simulator interior scene"
+          alt="Karts in the paddock"
           width={900}
           height={900}
           className="h-72 w-full rounded-xl object-cover"
         />
         <Image
           src={bp("/assets/005-1-scaled-900x900-1.jpg")}
-          alt="Simulator session in progress"
+          alt="Race car in the garage"
           width={900}
           height={900}
           className="h-72 w-full rounded-xl object-cover"
@@ -74,7 +74,7 @@ export default function AboutPage() {
           {trackRecord.map((item) => (
             <div
               key={item}
-              className="rounded-xl border border-zinc-200/70 bg-white/70 px-4 py-3 text-sm text-zinc-700"
+              className="border-b border-zinc-200 py-3 text-zinc-700"
             >
               {item}
             </div>

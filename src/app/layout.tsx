@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Rajdhani, Space_Grotesk } from "next/font/google";
+import { DM_Sans } from "next/font/google";
 import PlausibleProvider from "next-plausible";
 
 import "./globals.css";
@@ -8,14 +8,7 @@ import { SiteNavbar } from "@/components/site-navbar";
 import { SiteFooter } from "@/components/site-footer";
 import { StructuredData } from "@/components/structured-data";
 
-const headingFont = Rajdhani({
-  variable: "--font-heading",
-  weight: ["500", "600", "700"],
-  subsets: ["latin"],
-  display: "swap",
-});
-
-const bodyFont = Space_Grotesk({
+const bodyFont = DM_Sans({
   variable: "--font-body",
   subsets: ["latin"],
   display: "swap",
@@ -24,7 +17,7 @@ const bodyFont = Space_Grotesk({
 export const metadata: Metadata = {
   metadataBase: new URL("https://algarvesimracing.com"),
   title: {
-    default: "Algarve SimRacing | Portugal's Premier Sim Racing Experience",
+    default: "Algarve SimRacing | Sim racing in Portimão",
     template: "%s | Algarve SimRacing",
   },
   description:
@@ -42,7 +35,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Algarve SimRacing",
     description:
-      "Where Virtual Meets Reality. Elite sim racing sessions, events, and coaching in Portimão.",
+      "Simulator sessions, events, and coaching in Portimão.",
     url: "https://algarvesimracing.com",
     siteName: "Algarve SimRacing",
     locale: "en_US",
@@ -60,7 +53,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Algarve SimRacing",
     description:
-      "Portugal's Premier Sim Racing Experience in Portimão. Book your session now.",
+      "Drive in Portimão from €250 for two hours.",
     images: ["/assets/008-900x900-1.jpg"],
   },
   icons: {
@@ -74,7 +67,7 @@ export const metadata: Metadata = {
       { url: "/assets/favicon-192x192.png", sizes: "192x192", type: "image/png" },
     ],
     other: [
-      { rel: "mask-icon", url: "/assets/favicon-96x96.png", color: "#FF3131" },
+      { rel: "mask-icon", url: "/assets/favicon-96x96.png", color: "#019ad9" },
     ],
   },
 };
@@ -94,7 +87,7 @@ export default function RootLayout({
         />
         <StructuredData />
       </head>
-      <body className={`${headingFont.variable} ${bodyFont.variable} antialiased`}>
+      <body className={`${bodyFont.variable} antialiased`}>
         <Providers>
           <div className="min-h-screen bg-[var(--background)] text-[var(--foreground)]">
             <SiteNavbar />

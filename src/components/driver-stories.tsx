@@ -19,7 +19,7 @@ export function DriverStories({ stories }: { stories: DriverStory[] }) {
             className="group min-w-[90px] text-left"
             onClick={() => setActiveStory(story)}
           >
-            <div className="mx-auto h-[74px] w-[74px] rounded-full bg-gradient-to-tr from-[#FF3131] to-[#FF8A00] p-[2px]">
+            <div className="mx-auto h-[74px] w-[74px] rounded-full bg-asr-blue p-[2px]">
               <div className="h-full w-full overflow-hidden rounded-full border-2 border-white bg-black">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
